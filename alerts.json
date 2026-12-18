@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-17T10:40:53.796Z",
+  "lastUpdate": "2026-12-18T09:20:59.832Z",
   "alerteRougeDetectee": false,
   "aujourd_hui": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "niveau": 1,
     "phenomenes": "Aucun"
   },
   "demain": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "niveau": 1,
     "phenomenes": "Aucun"
   }
