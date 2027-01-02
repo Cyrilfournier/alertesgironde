@@ -1,14 +1,14 @@
 {
-  "lastUpdate": "2027-01-01T11:57:26.219Z",
-  "alerteRougeDetectee": true,
+  "lastUpdate": "2027-01-02T10:05:47.613Z",
+  "alerteRougeDetectee": false,
   "aujourd_hui": {
-    "date": "2027-01-01",
-    "niveau": 4,
-    "phenomenes": "Pluie-inondation"
+    "date": "2027-01-02",
+    "niveau": 1,
+    "phenomenes": "Aucun"
   },
   "demain": {
-    "date": "2027-01-02",
-    "niveau": 4,
-    "phenomenes": "Pluie-inondation"
+    "date": "2027-01-03",
+    "niveau": 1,
+    "phenomenes": "Aucun"
   }
 }
